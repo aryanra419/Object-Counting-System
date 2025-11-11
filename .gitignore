@@ -1,0 +1,26 @@
+```gitignore
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files
+*.pt
+*.weights
+
+# Dataset and media
+*.jpg
+*.jpeg
+*.png
+*.csv
+*.zip
+*.mp4
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db
