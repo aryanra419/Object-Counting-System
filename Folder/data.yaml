@@ -1,0 +1,4 @@
+train: "C:\\Users\\ar543\\OneDrive\\Desktop\\aryanrag\\helmet1\\train"
+val: "C:\\Users\\ar543\\OneDrive\\Desktop\\aryanrag\\helmet1\\valid"
+nc: 1
+names: ["helmet"]
